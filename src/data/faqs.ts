@@ -53,7 +53,7 @@ export const faqs: FAQ[] = [
   {
     question: "What services do you offer?",
     answer:
-      "We offer primary and preventive care, chronic condition management, acute and same-day visits, medication management, and women's and men's health.",
+      "We offer primary and preventive care, functional medicine, chronic condition management, rheumatology, acute and same-day visits, medication management, and women's and men's health.",
   },
   {
     question: "How do I schedule an appointment?",

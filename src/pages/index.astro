@@ -13,7 +13,7 @@ import { services } from '../data/services';
 import { faqs } from '../data/faqs';
 
 const pageTitle = SITE_TITLE;
-const pageDescription = "Compassionate and thorough primary care for adults 18 and older in Helena, Montana. Expert nurse practitioners offering preventive care, chronic condition management, women's & men's health, and same-day visits.";
+const pageDescription = "Compassionate and thorough primary care for adults 18 and older in Helena, Montana. Expert nurse practitioners offering preventive care, chronic condition management, rheumatology, functional medicine, women's & men's health, and same-day visits.";
 
 // schema.org structured data emitted as a @graph: the clinic (MedicalClinic)
 // plus a Person node per provider, cross-linked via worksFor/employee. Built
@@ -46,7 +46,7 @@ const clinic = {
     { "@type": "City", name: "Helena" },
     { "@type": "AdministrativeArea", name: "Lewis and Clark County, MT" },
   ],
-  medicalSpecialty: "PrimaryCare",
+  medicalSpecialty: ["PrimaryCare", "Rheumatologic"],
   audience: { "@type": "PeopleAudience", suggestedMinAge: 18 },
   openingHoursSpecification: BUSINESS.hours.map((h) => ({
     "@type": "OpeningHoursSpecification",
