@@ -35,6 +35,7 @@ export const providers: Provider[] = [
     alumniOf: ["Gonzaga University"],
     knowsAbout: [
       "Primary care",
+      "Functional medicine",
       "Critical care",
       "Internal medicine",
       "Mental health",
@@ -57,6 +58,7 @@ export const providers: Provider[] = [
     alumniOf: ["Montana State University", "Regis University"],
     knowsAbout: [
       "Primary care",
+      "Functional medicine",
       "Urgent care",
       "Emergency medicine",
       "Post-anesthesia care",
@@ -78,6 +80,7 @@ export const providers: Provider[] = [
     alumniOf: ["University of Mary"],
     knowsAbout: [
       "Primary care",
+      "Functional medicine",
       "Women's health",
       "Fertility Education and Medical Management (FEMM)",
       "Hormonal and menstrual health",

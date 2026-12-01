@@ -23,9 +23,12 @@ const insurers = acceptedInsurersList();
     </div>
 
     <!-- Services Grid -->
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+    <!-- Flex-wrap rather than grid so a short last row is centered instead of
+         left-aligned (8 cards = 3 + 3 + 2 at the 3-column breakpoint). Widths
+         subtract the gaps: 1 × gap-6 at 2 columns, 2 × gap-8 at 3 columns. -->
+    <div class="flex flex-wrap justify-center gap-6 lg:gap-8">
       {services.map((service) => (
-        <article class="service-card bg-egshell rounded-2xl p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+        <article class="service-card w-full md:w-[calc((100%_-_1.5rem)/2)] lg:w-[calc((100%_-_4rem)/3)] bg-egshell rounded-2xl p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
           <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
             class="text-accent-blue mb-6" role="img" aria-hidden="true">
