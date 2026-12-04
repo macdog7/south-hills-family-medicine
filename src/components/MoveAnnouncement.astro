@@ -3,7 +3,7 @@
 // very top of the homepage (before the hero) so nobody misses the new address.
 // The sticky MoveBanner strip links here (#moving). Facts come from config.ts
 // (UPCOMING / BUSINESS) and the provider data. Remove from index.astro once
-// both changes are live.
+// the Mon–Fri schedule is live.
 //
 // Hierarchy: the move is primary (big address + directions); the Mon–Fri
 // schedule is a secondary card.
@@ -11,7 +11,7 @@ import { BUSINESS, UPCOMING } from '../config';
 import { providers } from '../data/providers';
 
 const airica = providers.find((p) => p.id === 'airica');
-const { street, city, region, postalCode } = UPCOMING.address;
+const { street, city, region, postalCode } = BUSINESS.address;
 ---
 
 <section id="moving" class="bg-notice-50 border-b-4 border-notice" aria-labelledby="moving-heading">
@@ -29,14 +29,14 @@ const { street, city, region, postalCode } = UPCOMING.address;
           New location
         </span>
         <h2 id="moving-heading" class="text-4xl lg:text-5xl font-bold text-brand-800 leading-tight mb-4">
-          We're moving <span class="whitespace-nowrap">{UPCOMING.moveDate}!</span>
+          We've moved!
         </h2>
-        <p class="text-lg text-gray-700 mb-2">Starting {UPCOMING.moveDate}, you'll find us at our new clinic:</p>
+        <p class="text-lg text-gray-700 mb-2">As of {UPCOMING.moveDate}, you'll find us at our new clinic:</p>
         <address class="not-italic text-2xl lg:text-3xl font-bold text-brand-800 leading-snug mb-6">
           {street}<br />{city}, {region} {postalCode}
         </address>
         <div class="flex flex-wrap gap-3">
-          <a href={UPCOMING.mapUrl} target="_blank" rel="noopener noreferrer"
+          <a href={BUSINESS.mapUrl} target="_blank" rel="noopener noreferrer"
             class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-brand-800 text-white font-semibold shadow-md transition-all duration-300 hover:bg-brand-700 hover:shadow-lg hover:-translate-y-0.5">
             Get directions to the new clinic →
           </a>
@@ -46,8 +46,8 @@ const { street, city, region, postalCode } = UPCOMING.address;
           </a>
         </div>
         <p class="text-gray-700 mt-6">
-          We can't wait to welcome you into the space — and we're grateful for the patients who make
-          our clinic what it is.
+          We're excited to welcome you into our new space — and we're grateful for the patients who
+          make our clinic what it is.
         </p>
       </div>
 

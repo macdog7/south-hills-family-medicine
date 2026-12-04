@@ -1,5 +1,5 @@
 ---
-import { BUSINESS, UPCOMING, officeHours, acceptedInsurersList, closedDays } from '../config';
+import { BUSINESS, officeHours, acceptedInsurersList, closedDays } from '../config';
 
 const hours = officeHours();
 const insurers = acceptedInsurersList();
@@ -121,13 +121,6 @@ const insurers = acceptedInsurersList();
                   </div>
                 </div>
               </div>
-            </a>
-            <!-- Temporary: upcoming move (remove once BUSINESS.address is switched) -->
-            <a
-              href="/#moving"
-              class="mt-3 block rounded-xl bg-notice text-brand-900 p-3 font-semibold hover:brightness-95 transition"
-            >
-              Moving {UPCOMING.moveDate} to {UPCOMING.address.street}, {UPCOMING.address.city} →
             </a>
           </div>
 

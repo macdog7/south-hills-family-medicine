@@ -8,26 +8,25 @@
 // mistaken for part of the normal page chrome. The move is primary; the Mon–Fri
 // schedule is secondary and shown on wider screens only.
 //
-// Remove it from Header.astro once both changes are live — see the UPCOMING
-// comment in config.ts.
-import { UPCOMING } from '../config';
+// Remove it from Header.astro once the Mon–Fri schedule is live — see the
+// UPCOMING comment in config.ts.
+import { BUSINESS, UPCOMING } from '../config';
 
-const moveBadge = UPCOMING.moveDate.replace('December', 'Dec');
 const hoursBadge = UPCOMING.hoursStart.slice(0, 3);
 ---
 
 <a
   href="/#moving"
   class="group block bg-notice text-brand-900 hover:brightness-95 transition"
-  aria-label={`Important: we're moving ${UPCOMING.moveDate} to ${UPCOMING.address.street}. Starting in ${UPCOMING.hoursStart}, we'll see patients Monday through Friday. Read the details.`}
+  aria-label={`Important: we've moved to ${BUSINESS.address.street}. Starting in ${UPCOMING.hoursStart}, we'll see patients Monday through Friday. Read the details.`}
 >
   <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex items-center justify-center gap-3 text-[15px] sm:text-base whitespace-nowrap">
     <!-- Primary: the move -->
     <span class="flex items-center gap-2">
-      <span class="rounded bg-brand-800 text-white px-2 py-0.5 text-xs sm:text-sm font-bold uppercase tracking-wide">{moveBadge}</span>
+      <span class="rounded bg-brand-800 text-white px-2 py-0.5 text-xs sm:text-sm font-bold uppercase tracking-wide">New</span>
       <span class="font-bold">
-        <span class="sm:hidden">Moving to {UPCOMING.address.street}</span>
-        <span class="hidden sm:inline">We're moving to {UPCOMING.address.street}</span>
+        <span class="sm:hidden">Now at {BUSINESS.address.street}</span>
+        <span class="hidden sm:inline">We've moved to {BUSINESS.address.street}</span>
       </span>
     </span>
 

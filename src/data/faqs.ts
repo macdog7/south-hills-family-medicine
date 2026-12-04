@@ -42,13 +42,12 @@ export const faqs: FAQ[] = [
   },
   {
     question: "Where is South Hills Medicine located?",
-    // Second sentence is temporary — remove once BUSINESS.address is switched to UPCOMING.address.
-    answer: `We are located at ${address.street}, ${address.city}, ${address.region} ${address.postalCode}. Starting ${UPCOMING.moveDate}, we'll be at our new clinic: ${UPCOMING.address.street}, ${UPCOMING.address.city}, ${UPCOMING.address.region} ${UPCOMING.address.postalCode}.`,
+    answer: `We are located at ${address.street}, ${address.city}, ${address.region} ${address.postalCode}.`,
   },
   {
-    // Temporary — remove once the move and Mon–Fri schedule are live (see UPCOMING in config.ts).
-    question: "Is South Hills Medicine moving?",
-    answer: `Yes — on ${UPCOMING.moveDate} we're moving to ${UPCOMING.address.street}, ${UPCOMING.address.city}, ${UPCOMING.address.region} ${UPCOMING.address.postalCode}. Starting in ${UPCOMING.hoursStart}, we'll be seeing patients Monday through Friday. Our phone number stays the same: ${phoneDisplay}.`,
+    // Temporary — remove once the Mon–Fri schedule is live (see UPCOMING in config.ts).
+    question: "Did South Hills Medicine move?",
+    answer: `Yes — on ${UPCOMING.moveDate} we moved to our new clinic at ${address.street}, ${address.city}, ${address.region} ${address.postalCode}. Starting in ${UPCOMING.hoursStart}, we'll be seeing patients Monday through Friday. Our phone number stays the same: ${phoneDisplay}.`,
   },
   {
     question: "What services do you offer?",
