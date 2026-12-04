@@ -19,30 +19,21 @@ export const SITE_DESCRIPTION =
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
 /**
- * Announced-but-not-yet-effective changes, shown in the site-wide MoveBanner.
+ * Move + schedule announcement data, shown in the site-wide MoveBanner.
  * The live NAP/hours in BUSINESS below stay accurate to *today* (search
- * engines and patients rely on them), and switch over when each change happens:
+ * engines and patients rely on them):
  *
- *   - On/after Dec 1, 2026 (the move): set `BUSINESS.address = UPCOMING.address`
- *     and `BUSINESS.mapUrl = UPCOMING.mapUrl`.
+ *   - Done Dec 1, 2026: the move to 2748 Colonial Dr is live in
+ *     `BUSINESS.address`; the notices now say "we've moved".
  *   - In January 2027 (Mon–Fri schedule): set `BUSINESS.hours = UPCOMING.hours`,
  *     and update Airica's `schedule` line in src/data/providers.ts.
- *   - Once both are live, remove <MoveBanner /> from Header.astro,
- *     <MoveAnnouncement /> from index.astro, the footer move notice, the
- *     move sentence in the location FAQ, the "Is South Hills Medicine
- *     moving?" FAQ, and the `notice` colors in global.css.
+ *   - Then remove <MoveBanner /> from Header.astro, <MoveAnnouncement /> from
+ *     index.astro, the "Did South Hills Medicine move?" FAQ, the `notice`
+ *     colors in global.css, and this UPCOMING object.
  */
 export const UPCOMING = {
+  /** Date the move happened (Dec 1, 2026), for the "we've moved" notices. */
   moveDate: "December 1",
-  address: {
-    street: "2748 Colonial Dr",
-    city: "Helena",
-    region: "MT",
-    postalCode: "59601",
-    country: "US",
-  },
-  mapUrl:
-    "https://maps.google.com/?q=South+Hills+Medicine+2748+Colonial+Dr+Helena+MT+59601",
   hoursStart: "January",
   /** Office hours once the Monday–Friday schedule starts. */
   hours: [
@@ -65,9 +56,9 @@ export const BUSINESS = {
   phoneDisplay: "(406) 442-2205",
   email: "info@south-hills-medicine.com",
 
-  /** Current address. On Dec 1, 2026 switch to UPCOMING.address (see above). */
+  /** Current address (moved here from 301 Saddle Dr Suite D on Dec 1, 2026). */
   address: {
-    street: "301 Saddle Dr Suite D",
+    street: "2748 Colonial Dr",
     city: "Helena",
     region: "MT",
     postalCode: "59601",
@@ -99,9 +90,8 @@ export const BUSINESS = {
   ],
   insuranceNote: "We do not accept Medicare, Medicaid, or Tricare.",
 
-  /** Switch to UPCOMING.mapUrl together with the address. */
   mapUrl:
-    "https://maps.google.com/?q=South+Hills+Medicine+301+Saddle+Dr+Helena+MT+59601",
+    "https://maps.google.com/?q=South+Hills+Medicine+2748+Colonial+Dr+Helena+MT+59601",
 
   /** Profiles that reference this business, for schema.org `sameAs`. */
   sameAs: ["https://www.facebook.com/profile.php?id=100064733118312"],
