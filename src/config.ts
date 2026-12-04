@@ -90,8 +90,11 @@ export const BUSINESS = {
   ],
   insuranceNote: "We do not accept Medicare, Medicaid, or Tricare.",
 
+  /** Address-only query (no business name) in Google's documented Maps URLs
+   *  format, so the pin comes from the street address itself — not from the
+   *  Google Business Profile, which can lag behind an address change. */
   mapUrl:
-    "https://maps.google.com/?q=South+Hills+Medicine+2748+Colonial+Dr+Helena+MT+59601",
+    "https://www.google.com/maps/search/?api=1&query=2748+Colonial+Dr%2C+Helena%2C+MT+59601",
 
   /** Profiles that reference this business, for schema.org `sameAs`. */
   sameAs: ["https://www.facebook.com/profile.php?id=100064733118312"],
