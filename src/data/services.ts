@@ -69,6 +69,39 @@ export const services: ServiceCard[] = [
     },
   },
   {
+    icon: "leaf",
+    slug: "functional-medicine",
+    title: "Functional Medicine",
+    description:
+      "A whole-person approach that looks for the root causes of your symptoms, considering nutrition, sleep, stress, and lifestyle alongside conventional, evidence-based care.",
+    detail: {
+      intro: [
+        "Functional medicine looks at the whole person, not just a list of symptoms. At South Hills Medicine in Helena, Montana, all of our nurse practitioners bring a functional medicine perspective to their care: asking why a health problem is happening and working with you to address its root causes.",
+        "It isn't a replacement for conventional medicine. We use it alongside evidence-based primary care, so you get the treatment you need today and a plan for your long-term health.",
+      ],
+      sections: [
+        {
+          heading: "What it looks like in practice",
+          body: [
+            "Functional medicine starts with listening. We take time to understand your history, symptoms, and goals, and we consider how factors like nutrition, sleep, stress, physical activity, and environment may be affecting your health. Together, we turn those insights into practical steps that fit your life.",
+          ],
+        },
+        {
+          heading: "Who it can help",
+          body: [
+            "This approach can be especially helpful if you're living with a chronic condition, managing an autoimmune disease, dealing with symptoms that haven't had clear answers, or simply want to be more proactive about your health.",
+          ],
+        },
+        {
+          heading: "Functional medicine training",
+          body: [
+            "Arwyn Howard, ANP-BC, has completed the core curriculum at the Institute for Functional Medicine and brings that training to both her rheumatology and primary care practice.",
+          ],
+        },
+      ],
+    },
+  },
+  {
     icon: "trending",
     slug: "chronic-condition-management",
     title: "Chronic Condition Management",
@@ -96,6 +129,41 @@ export const services: ServiceCard[] = [
           heading: "When to reach out",
           body: [
             "Between scheduled visits, call us if your symptoms change, your readings move outside your usual range, or you have questions about your medications. Staying in touch helps us catch issues early.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    icon: "bone",
+    slug: "rheumatology",
+    title: "Rheumatology",
+    description:
+      "Care for adults living with autoimmune and inflammatory conditions such as rheumatoid arthritis, lupus, and gout, with ongoing monitoring and a functional medicine focus.",
+    detail: {
+      intro: [
+        "South Hills Medicine offers rheumatology care for adults in Helena, Montana. Arwyn Howard, ANP-BC, is a board-certified adult nurse practitioner who spent over three years practicing rheumatology at St. Peter's in Helena. She cares for adults navigating autoimmune conditions, chronic disease, and the confusing space in between.",
+        "Her approach pairs rheumatology with a functional medicine focus: listening closely, looking for root causes, and building a plan that fits your real life.",
+      ],
+      sections: [
+        {
+          heading: "Conditions we care for",
+          body: [
+            "Rheumatology focuses on autoimmune and inflammatory conditions that can affect the joints, muscles, and other parts of the body, such as rheumatoid arthritis, psoriatic arthritis, lupus, Sjögren's syndrome, and gout.",
+            "We also know that symptoms like joint pain, swelling, stiffness, and fatigue don't always add up to a clear diagnosis right away. Searching for answers can feel isolating, and we'll work through it with you.",
+          ],
+        },
+        {
+          heading: "How we work together",
+          body: [
+            "Rheumatology care is a long-term partnership. Visits include a careful review of your history and symptoms, appropriate lab work, and ongoing monitoring of your condition and medications.",
+            "Alongside conventional treatment, Arwyn looks at factors like nutrition, sleep, stress, and activity that can shape how you feel, and helps turn them into steps that fit your life.",
+          ],
+        },
+        {
+          heading: "Who it's for",
+          body: [
+            "Rheumatology care at South Hills Medicine is for adults 18 and older. Arwyn is currently accepting established rheumatology patients. Call us to ask about scheduling.",
           ],
         },
       ],
@@ -244,4 +312,7 @@ export const iconPaths: Record<string, string> = {
   heart:
     "M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z",
   shield: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",
+  // Lucide "bone" and "leaf" (ISC), each flattened to a single path.
+  bone: "M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z",
+  leaf: "M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10ZM2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12",
 };
