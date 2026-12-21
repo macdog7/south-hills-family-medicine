@@ -1,5 +1,5 @@
 import type { ImageMetadata } from "astro";
-import careyImg from "../assets/bio_carey.png";
+import careyImg from "../assets/bio_carey.jpg";
 import airicaImg from "../assets/bio_airica.jpg";
 import meganImg from "../assets/bio_megan.jpg";
 import arwynImg from "../assets/bio_arwyn.jpg";
